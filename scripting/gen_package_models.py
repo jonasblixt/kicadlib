@@ -50,9 +50,18 @@
 #     A = 0.8-1.0 (1.0 used), b = 0.15-0.25, L = 0.35-0.55, e = 0.4, 14
 #     terminals per side, exposed pad 4.6-4.8 (4.7 used). Pin 1 is the top
 #     of the left row (footprint pad 1 at x -3.4, y -2.6).
+#   Texas_REF0038A_WQFN-38-2EP_4x6mm_P0.4mm (TPS25751D): TPS25751 data
+#     sheet SLVSH93A, drawing 4226763/C p.80: 6.0 x 4.0, 0.8 max (used),
+#     b = 0.2 (0.15-0.25), L = 0.35 (0.25-0.45); pins 1-6 / 7-19 / 26-38
+#     at 0.4, pins 20-25 at 0.45 (y +-0.2, +-0.65, +-1.1); exposed pads
+#     2.72 x 2.65 at x -0.965 and 1.53 x 2.65 at x +1.56. Pin 1 is the top
+#     of the left row (footprint pad 1 at x -2.925, y -1.0).
 #   LED_Wurth_155124M173200_3.2x1.5mm_Horizontal (WL-SFSW side-view RGB):
 #     Wurth data sheet 155124M173200, p.1: base 3.2 x 0.5 x 1.0, lens
 #     2.2 wide reaching 1.0 out of the base. The lens is drawn as a box.
+#   Panasonic_PAN9019 (PAN9019 / PAN9019A Wi-Fi 6 + BT module): PAN9019A
+#     Product Specification Rev. 1.3, 3.1: 15.3 x 12.0 x 2.5 with case;
+#     substrate thickness (0.8) and can inset (0.3) ASSUMED, not dimensioned.
 #
 # Run with no arguments to regenerate all of them; --out writes elsewhere.
 #
@@ -185,6 +194,25 @@ def texas_rsm0032a():
             'TI RSM0032A VQFN-32 4x4x0.9 mm, BQ40Z50-R2')
 
 
+def texas_ref0038a():
+    # TPS25751 data sheet SLVSH93A, REF0038A drawing 4226763/C (see header).
+    dx, dy, a, b, l = 6.0, 4.0, 0.8, 0.2, 0.35
+    t, out = 0.2, 0.02
+    boxes = [box_c(0, 0, 0, dx, dy, a, BODY_BLACK)]
+    for sign in (-1, 1):
+        for i in range(13):                                  # long sides
+            boxes.append(box_c(-2.4 + 0.4 * i, sign * (dy / 2 - l / 2 + out / 2), 0, b, l + out, t, TIN))
+    for i in range(6):                                       # left, 0.4 pitch
+        boxes.append(box_c(-(dx / 2 - l / 2 + out / 2), -1.0 + 0.4 * i, 0, l + out, b, t, TIN))
+    for y in (-1.1, -0.65, -0.2, 0.2, 0.65, 1.1):            # right, 0.45 pitch
+        boxes.append(box_c(dx / 2 - l / 2 + out / 2, y, 0, l + out, b, t, TIN))
+    boxes.append(box_c(-0.965, 0, 0, 2.72, 2.65, 0.02, TIN))
+    boxes.append(box_c(1.56, 0, 0, 1.53, 2.65, 0.02, TIN))
+    boxes.append(box_c(-2.5, 1.5, a, 0.5, 0.5, 0.01, MARK))   # pin 1 (footprint -x, -y)
+    return ('Texas_REF0038A_WQFN-38-2EP_4x6mm_P0.4mm', boxes,
+            'TI REF0038A WQFN-38 6x4x0.8 mm, two exposed pads, TPS25751D')
+
+
 def st_vqfn56():
     # STPMIC25 data sheet DS14278 Rev 7, Table 109 (see header).
     d, a, b, e, l, ep = 6.5, 0.9, 0.2, 0.4, 0.4, 4.5
@@ -259,6 +287,21 @@ def led_wurth_155124m173200():
             'Wurth WL-SFSW 155124M173200 side-view RGB LED 3.2x1.5x1.0 mm')
 
 
+def panasonic_pan9019():
+    # PAN9019A Product Specification Rev. 1.3, 3.1: 15.30 x 12.00 (+-0.35),
+    # 2.50 (+-0.20) high with the shield case. The drawing shows a substrate
+    # with a smaller can on it but gives no other dimensions: substrate
+    # 0.8 thick and a can inset 0.3 per side are ASSUMED. Pin A1 is the
+    # bottom-left pad (footprint x -7.0, y +4.9 -> model y -4.9). No vendor
+    # STEP is published (pideu.panasonic.de lists PDFs only, 2026-11-21).
+    w, d, h, sub, inset = 15.3, 12.0, 2.5, 0.8, 0.3
+    boxes = [box_c(0, 0, 0, w, d, sub, (0.10, 0.35, 0.15)),
+             box_c(0, 0, sub, w - 2 * inset, d - 2 * inset, h - sub, (0.78, 0.78, 0.80)),
+             box_c(-6.3, -4.2, h, 0.6, 0.6, 0.01, BODY_DARK)]
+    return ('Panasonic_PAN9019', boxes,
+            'Panasonic PAN9019/PAN9019A Wi-Fi 6 + Bluetooth module 15.3x12x2.5 mm (envelope)')
+
+
 # Plain bodies for migrated IC footprints (F7.4) that had no model anywhere
 # (repo, git history, old projects). Body = the footprint's F.Fab body (in
 # footprint coordinates), pin-1 mark at the chamfered F.Fab corner (flipped
@@ -285,6 +328,10 @@ PLAIN_BODIES = {
     'Johanson_1575AT43A0040': (-3.5, -1.0, 3.5, 1.0, 0.8, (-3.5, -1.0), 'Johanson 1575AT43A0040001E rev 4.0, T 0.80'),
     'onsemi_UQFN-12_1.7x2mm_P0.4mm': (-0.85, -1.0, 0.85, 1.0, 0.55, (-0.85, -1.0), 'onsemi case 523AE, A 0.55 max'),
     'NXP_FCBGA-548_15x15mm_Layout29x29_P0.5mm': (-7.5, -7.5, 7.5, 7.5, 1.48, (-7.5, -7.5), 'IMX8MPIEC Rev. 2.2 Fig. 52 (98ASA01539D), 1.181-1.481, max used'),
+    # TDK ANT162442DT-2001A2 (data sheet Ver. 9.0 p.2: 1.6 x 0.8, 0.40 max);
+    # the mark is at terminal 1 (2.4 GHz radiator, -x end)
+    'TDK_ANT162442DT-2001A2': (-0.8, -0.4, 0.8, 0.4, 0.4, (-0.8, -0.4), 'TDK data sheet Ver. 9.0, T 0.40 max'),
+    'TDK_ANT162442DT-2001A2_Antenna_8x5mm': (-0.8, -0.4, 0.8, 0.4, 0.4, (-0.8, -0.4), 'TDK data sheet Ver. 9.0, T 0.40 max'),
 }
 
 
@@ -311,8 +358,8 @@ def main():
         write_step_boxes(path, name, boxes, descr)
         print('wrote %s (%d boxes)' % (path, len(boxes)))
     for fn in (qfn20_si3402, analog_udc18, sullins_gbc08_m89, nx1255gb, texas_yje, apem_pt65503,
-               texas_rsm0032a, texas_q3a, st_vqfn56, nxp_sot949_6,
-               led_wurth_155124m173200):
+               texas_rsm0032a, texas_q3a, texas_ref0038a, st_vqfn56, nxp_sot949_6,
+               led_wurth_155124m173200, panasonic_pan9019):
         name, boxes, descr = fn()
         path = os.path.join(out, name + '.step')
         write_step_boxes(path, name, boxes, descr)

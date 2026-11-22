@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+# Generates footprints/Jonas.pretty/Samtec_HTSW-104-08-L-S_EdgeMount.kicad_mod:
+# a Samtec HTSW-104-08-L-S (1x04, 2.54 mm, straight .025 in square posts) laid
+# flat in a notch in the PCB edge, for UPM V2 J3 (open-drain outputs on bezel B
+# of a Hammond 1455A802).
+#
+# Not a Samtec mounting style: the land pattern is ours. The header's tails lie
+# on SMT pads on the top side, its insulator sits in a notch in the board end
+# and its posts point out of the board. The post tips end REACH beyond the PCB
+# edge, the same as the mating face of the Wurth 632723130112 mid-mount USB-C
+# receptacle beside it (2.51 mm), so in the enclosure they are flush with the
+# bezel's panel and the bezel opening acts as the shroud: a Dupont housing goes
+# into the opening and through the notch onto the posts.
+#
+# Dimensions, Samtec print HTSW-XXX-XX-XXX-X-XX-XX-XX rev BQ:
+#   sheet 2: insulator 2.54 REF along the pins, 2.489 REF thick (single row),
+#            A = N x 2.54 (+0.127/-0.381) long; pins 0.64 mm square
+#   sheet 6, Table 1, lead style -08: L = 13.46, C (post) = 5.84, so the tail
+#            is 13.46 - 5.84 - 2.54 = 5.08
+# HTSW (LCP) rather than TSW: Samtec rates TSW for leaded wave soldering only.
+#
+# Footprint frame: origin on the PCB edge in the middle of the header, +Y out
+# of the board (towards the mating side), pin 1 at -X. The notch is not part of
+# the footprint (the board outline script draws it on Edge.Cuts); it is drawn
+# here on Dwgs.User: NOTCH_W wide, reaching in to the insulator's rear face,
+# with a half-circle relief of RELIEF radius on each side wall at the inner
+# corners so the square insulator seats against the inner wall.
+#
+# 3D model: Samtec's STEP (TraceParts, HTSW-104-08-S-S, part version 1.1.1;
+# the plating code does not change the geometry): pins along its X at 0 to
+# 7.62, posts towards +Y, insulator Y -2.54 to 0, pin centre line at Z 0. It is
+# turned 180 deg about X so the tails point into the board and then offset so
+# pin 1 is over pad 1, the insulator where it is drawn here and the pin centre
+# line PIN_Z above the board (0.32 to the pin centre on the pad, plus solder).
+#
+#   python scripting/gen_samtec_htsw_edgemount.py
+import uuid
+from pathlib import Path
+
+NAME = "Samtec_HTSW-104-08-L-S_EdgeMount"
+OUT = Path(__file__).resolve().parent.parent / "footprints" / "Jonas.pretty" / f"{NAME}.kicad_mod"
+
+N, P = 4, 2.54
+BODY_L, BODY_T, BODY_W = 2.54, 2.489, N * 2.54
+POST, TAIL, PIN = 5.84, 5.08, 0.64
+REACH = 2.51            # post tips beyond the PCB edge (Wurth 632723130112 mating face)
+PIN_Z = 0.35
+PAD_W, PAD_L, PAD_IN = 1.0, 5.1, 0.25   # pads start PAD_IN behind the notch's inner wall
+# The notch passes a Harwin M20-1060400 crimp housing (drawing M20-106XX00: 2.54 x 4 + 0.20
+# +-0.30 = 10.66 at most) with 0.27 per side; it moves with the board, so the board's play in
+# its enclosure does not count here.
+NOTCH_W, RELIEF = 11.2, 0.5
+
+FRONT = REACH - POST    # insulator front face, -3.33
+BACK = FRONT - BODY_L   # insulator rear face = the notch's inner wall, -5.87
+TAIL_END = BACK - TAIL  # -10.95
+PAD_Y = BACK - PAD_IN - PAD_L / 2
+PAD_END = BACK - PAD_IN - PAD_L
+XS = [(i - (N - 1) / 2) * P for i in range(N)]
+
+_n = 0
+
+
+def uid():
+    global _n
+    _n += 1
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, f"jonas-kicadlib/{NAME}/{_n}"))
+
+
+def f(v):
+    return f"{round(v, 4):g}"
+
+
+def stroke(w):
+    return f"\t\t(stroke\n\t\t\t(width {f(w)})\n\t\t\t(type solid)\n\t\t)\n"
+
+
+def line(x1, y1, x2, y2, layer, w):
+    return (f"\t(fp_line\n\t\t(start {f(x1)} {f(y1)})\n\t\t(end {f(x2)} {f(y2)})\n{stroke(w)}"
+            f'\t\t(layer "{layer}")\n\t\t(uuid "{uid()}")\n\t)\n')
+
+
+def arc(s, m, e, layer, w):
+    return (f"\t(fp_arc\n\t\t(start {f(s[0])} {f(s[1])})\n\t\t(mid {f(m[0])} {f(m[1])})\n\t\t(end {f(e[0])} {f(e[1])})\n"
+            f'{stroke(w)}\t\t(layer "{layer}")\n\t\t(uuid "{uid()}")\n\t)\n')
+
+
+def rect(x1, y1, x2, y2, layer, w):
+    return (f"\t(fp_rect\n\t\t(start {f(x1)} {f(y1)})\n\t\t(end {f(x2)} {f(y2)})\n{stroke(w)}"
+            f'\t\t(fill no)\n\t\t(layer "{layer}")\n\t\t(uuid "{uid()}")\n\t)\n')
+
+
+def text(kind, s, x, y, layer, size, th, hide=False):
+    h = "\t\t(hide yes)\n" if hide else ""
+    head = f'\t(property "{kind}" "{s}"' if kind != "user" else f'\t(fp_text user "{s}"'
+    return (f"{head}\n\t\t(at {f(x)} {f(y)} 0)\n\t\t(layer \"{layer}\")\n{h}\t\t(uuid \"{uid()}\")\n"
+            f"\t\t(effects\n\t\t\t(font\n\t\t\t\t(size {f(size)} {f(size)})\n"
+            + (f"\t\t\t\t(thickness {f(th)})\n" if th else "") + "\t\t\t)\n\t\t)\n\t)\n")
+
+
+DESCR = (f"Samtec HTSW-104-08-L-S, 1x04 2.54 mm straight .025 in square post header, laid flat in a notch in the PCB edge: "
+         f"tails on SMT pads on the top side, insulator in the notch, posts out of the board with their tips {REACH} mm beyond "
+         f"the edge (flush with a Wurth 632723130112 USB-C mating face). Not a Samtec mounting style; generated by "
+         f"scripting/gen_samtec_htsw_edgemount.py, whose header has the reasoning. Dimensions from the Samtec print "
+         f"HTSW-XXX-XX-XXX-X-XX-XX-XX rev BQ: insulator 2.54 x 2.489 x 10.16 (+0.127/-0.381), pins 0.64 square, lead style -08 "
+         f"tail 5.08 and post 5.84. HTSW (LCP) rather than TSW: Samtec rates TSW for leaded wave soldering only. Origin on the "
+         f"PCB edge, +Y out of the board, pin 1 at -X. Insulator Y {f(BACK)} to {f(FRONT)}. The notch is NOT part of the "
+         f"footprint; it is drawn on Dwgs.User: {f(NOTCH_W)} wide, {f(-BACK)} deep (to the insulator's rear face), relieved "
+         f"with R {f(RELIEF)} half circles at the inner corners. Pads {f(PAD_W)} x {f(PAD_L)}, {f(PAD_IN)} mm behind the "
+         f"notch wall (needs an edge clearance rule of {f(PAD_IN)} mm or less). Pin centre line about {f(PIN_Z)} mm above "
+         f"the board's top face; the insulator spans about -0.9 to +1.6 mm about it. 3D model: Samtec's STEP (TraceParts, "
+         f"HTSW-104-08-S-S, same geometry), turned 180 deg about X and offset so pin 1 is over pad 1.")
+
+o = []
+o.append(f'(footprint "{NAME}"\n\t(version 20260206)\n\t(generator "pcbnew")\n\t(generator_version "10.0")\n\t(layer "F.Cu")\n')
+o.append(f'\t(descr "{DESCR}")\n\t(tags "pin header 2.54 1x04 edge mount notch horizontal SMT Samtec HTSW")\n')
+o.append(text("Reference", "REF**", 0, PAD_END - 2.1, "F.SilkS", 1, 0.15))
+o.append(text("Value", NAME, 0, REACH + 1.5, "F.Fab", 1, 0.15))
+o.append(text("Datasheet", "https://suddendocs.samtec.com/prints/htsw-xxx-xx-xxx-x-xx-xx-xx-mkt.pdf", 0, 0, "F.Fab", 1.27, 0, True))
+o.append(text("Description", "Samtec HTSW-104-08-L-S 1x04 2.54 mm header laid flat in a notch in the PCB edge, SMT tails",
+              0, 0, "F.Fab", 1.27, 0, True))
+o.append("\t(attr smd)\n\t(duplicate_pad_numbers_are_jumpers no)\n")
+# silkscreen: behind the pads, with a pin-1 dot
+ys = PAD_END - 0.4
+xe = XS[-1] + PAD_W / 2 + 0.5
+o.append(line(-xe, ys, xe, ys, "F.SilkS", 0.12))
+for s in (-1, 1):
+    o.append(line(s * xe, ys, s * xe, ys + 1.15, "F.SilkS", 0.12))
+o.append(f'\t(fp_circle\n\t\t(center {f(XS[0])} {f(ys - 0.65)})\n\t\t(end {f(XS[0] + 0.2)} {f(ys - 0.65)})\n'
+         f'{stroke(0.12)}\t\t(fill yes)\n\t\t(layer "F.SilkS")\n\t\t(uuid "{uid()}")\n\t)\n')
+# Dwgs.User: the PCB edge with the notch
+hw, r = NOTCH_W / 2, RELIEF
+o.append(line(-hw - 2, 0, -hw, 0, "Dwgs.User", 0.1))
+o.append(line(hw, 0, hw + 2, 0, "Dwgs.User", 0.1))
+for s in (-1, 1):
+    o.append(line(s * hw, 0, s * hw, BACK + 2 * r, "Dwgs.User", 0.1))
+    o.append(arc((s * hw, BACK + 2 * r), (s * (hw + r), BACK + r), (s * hw, BACK), "Dwgs.User", 0.1))
+o.append(line(-hw, BACK, hw, BACK, "Dwgs.User", 0.1))
+o.append(text("user", "PCB edge, notch", hw + 3.5, 0.6, "Dwgs.User", 0.5, 0.08))
+# courtyard: pads, notch reliefs and the posts
+cx = hw + r + 0.25
+o.append(rect(-cx, ys - 1.2, cx, REACH + 0.25, "F.CrtYd", 0.05))
+# fab: insulator with a pin-1 chamfer, tails, posts
+bw = BODY_W / 2
+o.append(f'\t(fp_poly\n\t\t(pts\n\t\t\t(xy {f(-bw + 0.5)} {f(BACK)})\n\t\t\t(xy {f(bw)} {f(BACK)})\n\t\t\t(xy {f(bw)} {f(FRONT)})\n'
+         f'\t\t\t(xy {f(-bw)} {f(FRONT)})\n\t\t\t(xy {f(-bw)} {f(BACK + 0.5)})\n\t\t)\n{stroke(0.1)}\t\t(fill no)\n'
+         f'\t\t(layer "F.Fab")\n\t\t(uuid "{uid()}")\n\t)\n')
+for x in XS:
+    o.append(rect(x - PIN / 2, TAIL_END, x + PIN / 2, BACK, "F.Fab", 0.1))
+    o.append(rect(x - PIN / 2, FRONT, x + PIN / 2, REACH, "F.Fab", 0.1))
+o.append(text("user", "${REFERENCE}", 0, (BACK + FRONT) / 2, "F.Fab", 0.8, 0.12))
+for i, x in enumerate(XS, 1):
+    o.append(f'\t(pad "{i}" smd roundrect\n\t\t(at {f(x)} {f(PAD_Y)})\n\t\t(size {f(PAD_W)} {f(PAD_L)})\n'
+             f'\t\t(layers "F.Cu" "F.Paste" "F.Mask")\n\t\t(roundrect_rratio 0.25)\n\t\t(uuid "{uid()}")\n\t)\n')
+o.append("\t(embedded_fonts no)\n")
+o.append(f'\t(model "${{JONAS_KICADLIB}}/footprints/Jonas.3dshapes/{NAME}.step"\n'
+         f"\t\t(offset\n\t\t\t(xyz {f(XS[0])} {f(-FRONT)} {f(PIN_Z)})\n\t\t)\n"
+         f"\t\t(scale\n\t\t\t(xyz 1 1 1)\n\t\t)\n\t\t(rotate\n\t\t\t(xyz 180 0 0)\n\t\t)\n\t)\n)\n")
+OUT.write_text("".join(o), encoding="utf-8", newline="\n")
+print(f"{OUT.name}: insulator Y {BACK:.2f} to {FRONT:.2f}, pads at Y {PAD_Y:.3f}, notch {NOTCH_W} x {-BACK:.2f}")
