@@ -11576,7 +11576,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin power_in line
 				(at -5.08 6.35 0)
 				(length 5.08)
 				(name "GND"
@@ -11900,7 +11900,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin power_in line
 				(at -5.08 3.81 0)
 				(length 5.08)
 				(name "GND"
@@ -11990,7 +11990,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin power_in line
 				(at -5.08 1.27 0)
 				(length 5.08)
 				(name "GND_EP"

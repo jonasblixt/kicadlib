@@ -12866,7 +12866,7 @@
 	)
 	(symbol "Wurth_632723130112"
 		(pin_names
-			(offset 1.016)
+			(offset 1.27)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12874,7 +12874,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 52.07 0)
+			(at -11.43 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12885,7 +12885,7 @@
 			)
 		)
 		(property "Value" "Wurth_632723130112"
-			(at 0 -1.27 0)
+			(at 1.27 -27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12952,21 +12952,345 @@
 		)
 		(symbol "Wurth_632723130112_0_1"
 			(rectangle
-				(start 0 50.8)
-				(end 30.48 0)
+				(start -1.27 16.51)
+				(end 1.27 -13.97)
 				(stroke
-					(width 0.254)
+					(width 0.1524)
 					(type default)
 				)
 				(fill
 					(type none)
 				)
 			)
+			(rectangle
+				(start -1.27 15.79)
+				(end -2.17 14.69)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 13.25)
+				(end -2.17 12.15)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 10.71)
+				(end -2.17 9.61)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 8.17)
+				(end -2.17 7.07)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 5.63)
+				(end -2.17 4.53)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 3.09)
+				(end -2.17 1.99)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 0.55)
+				(end -2.17 -0.55)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -1.99)
+				(end -2.17 -3.09)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.53)
+				(end -2.17 -5.63)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.07)
+				(end -2.17 -8.17)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -9.61)
+				(end -2.17 -10.71)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -12.15)
+				(end -2.17 -13.25)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 15.79)
+				(end 2.17 14.69)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 13.25)
+				(end 2.17 12.15)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 10.71)
+				(end 2.17 9.61)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 8.17)
+				(end 2.17 7.07)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 5.63)
+				(end 2.17 4.53)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 3.09)
+				(end 2.17 1.99)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 0.55)
+				(end 2.17 -0.55)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 -1.99)
+				(end 2.17 -3.09)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 -4.53)
+				(end 2.17 -5.63)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 -7.07)
+				(end 2.17 -8.17)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 -9.61)
+				(end 2.17 -10.71)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 -12.15)
+				(end 2.17 -13.25)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.668 17.78) (xy 10.5767 19.1725) (xy 10.3045 20.5411) (xy 9.8559 21.8625) (xy 9.2388 23.114)
+					(xy 8.4635 24.2743) (xy 7.5434 25.3234) (xy 6.4943 26.2435) (xy 5.334 27.0188) (xy 4.0825 27.6359)
+					(xy 2.7611 28.0845) (xy 1.3925 28.3567) (xy 0 28.448) (xy -1.3925 28.3567) (xy -2.7611 28.0845)
+					(xy -4.0825 27.6359) (xy -5.334 27.0188) (xy -6.4943 26.2435) (xy -7.5434 25.3234) (xy -8.4635 24.2743)
+					(xy -9.2388 23.114) (xy -9.8559 21.8625) (xy -10.3045 20.5411) (xy -10.5767 19.1725) (xy -10.668 17.78)
+					(xy -10.668 -15.24) (xy -10.5767 -16.6325) (xy -10.3045 -18.0011) (xy -9.8559 -19.3225) (xy -9.2388 -20.574)
+					(xy -8.4635 -21.7343) (xy -7.5434 -22.7834) (xy -6.4943 -23.7035) (xy -5.334 -24.4788) (xy -4.0825 -25.0959)
+					(xy -2.7611 -25.5445) (xy -1.3925 -25.8167) (xy 0 -25.908) (xy 1.3925 -25.8167) (xy 2.7611 -25.5445)
+					(xy 4.0825 -25.0959) (xy 5.334 -24.4788) (xy 6.4943 -23.7035) (xy 7.5434 -22.7834) (xy 8.4635 -21.7343)
+					(xy 9.2388 -20.574) (xy 9.8559 -19.3225) (xy 10.3045 -18.0011) (xy 10.5767 -16.6325) (xy 10.668 -15.24)
+					(xy 10.668 17.78)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.43 17.78) (xy 11.3322 19.2719) (xy 11.0405 20.7383) (xy 10.5599 22.1541) (xy 9.8987 23.495)
+					(xy 9.068 24.7381) (xy 8.0822 25.8622) (xy 6.9581 26.848) (xy 5.715 27.6787) (xy 4.3741 28.3399)
+					(xy 2.9583 28.8205) (xy 1.4919 29.1122) (xy 0 29.21) (xy -1.4919 29.1122) (xy -2.9583 28.8205)
+					(xy -4.3741 28.3399) (xy -5.715 27.6787) (xy -6.9581 26.848) (xy -8.0822 25.8622) (xy -9.068 24.7381)
+					(xy -9.8987 23.495) (xy -10.5599 22.1541) (xy -11.0405 20.7383) (xy -11.3322 19.2719) (xy -11.43 17.78)
+					(xy -11.43 -15.24) (xy -11.3322 -16.7319) (xy -11.0405 -18.1983) (xy -10.5599 -19.6141) (xy -9.8987 -20.955)
+					(xy -9.068 -22.1981) (xy -8.0822 -23.3222) (xy -6.9581 -24.308) (xy -5.715 -25.1387) (xy -4.3741 -25.7999)
+					(xy -2.9583 -26.2805) (xy -1.4919 -26.5722) (xy 0 -26.67) (xy 1.4919 -26.5722) (xy 2.9583 -26.2805)
+					(xy 4.3741 -25.7999) (xy 5.715 -25.1387) (xy 6.9581 -24.308) (xy 8.0822 -23.3222) (xy 9.068 -22.1981)
+					(xy 9.8987 -20.955) (xy 10.5599 -19.6141) (xy 11.0405 -18.1983) (xy 11.3322 -16.7319) (xy 11.43 -15.24)
+					(xy 11.43 17.78)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(text "Front view"
+				(at 0 23.18 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "A row: top side"
+				(at 0 20.38 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
 		)
 		(symbol "Wurth_632723130112_1_1"
 			(pin passive line
-				(at -5.08 35.56 0)
-				(length 5.08)
+				(at 17.78 15.24 180)
+				(length 6.35)
 				(name "GND"
 					(effects
 						(font
@@ -12983,8 +13307,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 20.32 180)
-				(length 5.08)
+				(at 17.78 12.7 180)
+				(length 6.35)
 				(name "SSTXP1"
 					(effects
 						(font
@@ -13001,8 +13325,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 17.78 180)
-				(length 5.08)
+				(at 17.78 10.16 180)
+				(length 6.35)
 				(name "SSTXN1"
 					(effects
 						(font
@@ -13019,8 +13343,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 48.26 0)
-				(length 5.08)
+				(at 17.78 7.62 180)
+				(length 6.35)
 				(name "VBUS"
 					(effects
 						(font
@@ -13037,8 +13361,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 48.26 180)
-				(length 5.08)
+				(at 17.78 5.08 180)
+				(length 6.35)
 				(name "CC1"
 					(effects
 						(font
@@ -13055,8 +13379,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 40.64 180)
-				(length 5.08)
+				(at 17.78 2.54 180)
+				(length 6.35)
 				(name "DP1"
 					(effects
 						(font
@@ -13073,8 +13397,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 38.1 180)
-				(length 5.08)
+				(at 17.78 0 180)
+				(length 6.35)
 				(name "DN1"
 					(effects
 						(font
@@ -13091,8 +13415,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 27.94 180)
-				(length 5.08)
+				(at 17.78 -2.54 180)
+				(length 6.35)
 				(name "SBU1"
 					(effects
 						(font
@@ -13109,8 +13433,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 45.72 0)
-				(length 5.08)
+				(at 17.78 -5.08 180)
+				(length 6.35)
 				(name "VBUS"
 					(effects
 						(font
@@ -13127,8 +13451,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 2.54 180)
-				(length 5.08)
+				(at 17.78 -7.62 180)
+				(length 6.35)
 				(name "SSRXN2"
 					(effects
 						(font
@@ -13145,8 +13469,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 5.08 180)
-				(length 5.08)
+				(at 17.78 -10.16 180)
+				(length 6.35)
 				(name "SSRXP2"
 					(effects
 						(font
@@ -13163,8 +13487,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 33.02 0)
-				(length 5.08)
+				(at 17.78 -12.7 180)
+				(length 6.35)
 				(name "GND"
 					(effects
 						(font
@@ -13181,8 +13505,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 30.48 0)
-				(length 5.08)
+				(at -17.78 -12.7 0)
+				(length 6.35)
 				(name "GND"
 					(effects
 						(font
@@ -13199,8 +13523,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 10.16 180)
-				(length 5.08)
+				(at -17.78 -10.16 0)
+				(length 6.35)
 				(name "SSTXP2"
 					(effects
 						(font
@@ -13217,8 +13541,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 7.62 180)
-				(length 5.08)
+				(at -17.78 -7.62 0)
+				(length 6.35)
 				(name "SSTXN2"
 					(effects
 						(font
@@ -13235,8 +13559,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 43.18 0)
-				(length 5.08)
+				(at -17.78 -5.08 0)
+				(length 6.35)
 				(name "VBUS"
 					(effects
 						(font
@@ -13253,8 +13577,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 45.72 180)
-				(length 5.08)
+				(at -17.78 -2.54 0)
+				(length 6.35)
 				(name "CC2"
 					(effects
 						(font
@@ -13271,8 +13595,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 35.56 180)
-				(length 5.08)
+				(at -17.78 0 0)
+				(length 6.35)
 				(name "DP2"
 					(effects
 						(font
@@ -13289,8 +13613,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 33.02 180)
-				(length 5.08)
+				(at -17.78 2.54 0)
+				(length 6.35)
 				(name "DN2"
 					(effects
 						(font
@@ -13307,8 +13631,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 25.4 180)
-				(length 5.08)
+				(at -17.78 5.08 0)
+				(length 6.35)
 				(name "SBU2"
 					(effects
 						(font
@@ -13325,8 +13649,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 40.64 0)
-				(length 5.08)
+				(at -17.78 7.62 0)
+				(length 6.35)
 				(name "VBUS"
 					(effects
 						(font
@@ -13343,8 +13667,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 12.7 180)
-				(length 5.08)
+				(at -17.78 10.16 0)
+				(length 6.35)
 				(name "SSRXN1"
 					(effects
 						(font
@@ -13361,8 +13685,8 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 15.24 180)
-				(length 5.08)
+				(at -17.78 12.7 0)
+				(length 6.35)
 				(name "SSRXP1"
 					(effects
 						(font
@@ -13379,8 +13703,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 27.94 0)
-				(length 5.08)
+				(at -17.78 15.24 0)
+				(length 6.35)
 				(name "GND"
 					(effects
 						(font
@@ -13397,8 +13721,8 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 22.86 0)
-				(length 5.08)
+				(at 0 -33.02 90)
+				(length 6.35)
 				(name "SHIELD"
 					(effects
 						(font

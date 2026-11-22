@@ -18,8 +18,12 @@
 # RTC_RESET_B goes high-Z with an internal pull-up to LDO1: open_collector.
 # The level translator (SDAH/SCLH/SDAL/SCLL) senses direction
 # automatically: bidirectional.
+# Three units as on the EVK (U6A/B/C): bucks with their inputs and the
+# load switch, LDOs, control / I2C / crystal / status with VSYS and the
+# grounds. Pins sit in the rows of the power sheet's circuit (empty rows
+# between them, col() below), so its wires run straight across; split
+# 2026-11-20 at Jonas's request (was one 45.72 x 114.3 mm unit).
 NAME = "PCA9450CHN"
-TITLE = "PCA9450C PMIC"
 PINCOUNT = 57
 PROPS = {
     "Footprint": "Jonas:NXP_SOT949-6_HVQFN-56-1EP_7x7mm_P0.4mm_EP4.7x4.7mm",
@@ -30,47 +34,49 @@ PROPS = {
     "ki_fp_filters": "*SOT949*HVQFN*56*7x7mm*P0.4mm*",
 }
 pw, po, o, i, io, oc = "power_in", "power_out", "output", "input", "bidirectional", "open_collector"
-LEFT = [
-    ("Power", [
-        ("53", "VSYS", pw), ("56", "INL1", pw),
-        None,
-        ("5", "AGND", pw), ("43", "BUCK_AGND", pw), ("57", "EP", pw),
-    ]),
-    ("Buck Inputs", [
-        ("33", "INB13", pw), ("34", "INB13", pw), ("35", "INB13", pw),
-        None,
-        ("47", "INB26", pw), ("48", "INB26", pw), ("49", "INB26", pw),
-        None,
-        ("16", "INB45", pw), ("17", "INB45", pw), ("18", "INB45", pw),
-    ]),
-    ("Load Switch", [("22", "SWIN", pw), ("12", "SW_EN", i), ("23", "SWOUT", po)]),
-    ("Control", [
-        ("39", "PMIC_ON_REQ", i), ("40", "PMIC_STBY_REQ", i), ("8", "PMIC_RST_B", i),
-        ("28", "WDOG_B", i), ("29", "SD_VSEL", i), ("30", "R_SNSP3_CFG", i),
-    ]),
-    ("I2C", [("41", "SCL", i), ("42", "SDA", io)]),
-    ("32 kHz Crystal", [("10", "XTAL_IN", i), ("11", "XTAL_OUT", o)]),
-]
-RIGHT = [
-    ("Bucks", [
-        ("36", "LX1", o), ("37", "LX1", o), ("38", "R_SNSP1", po),
-        None,
-        ("31", "LX3", o), ("32", "LX3", o),
-        None,
-        ("45", "LX2", o), ("46", "LX2", o), ("44", "R_SNSP2", po),
-        None,
-        ("19", "LX4", o), ("20", "LX4", o), ("21", "BUCK4FB", po),
-        None,
-        ("15", "LX5", o), ("14", "BUCK5FB", po),
-        None,
-        ("50", "LX6", o), ("51", "LX6", o), ("52", "BUCK6FB", po),
-    ]),
-    ("LDOs", [
-        ("3", "LDO1", po), ("2", "LDO2", po), ("54", "LDO3", po),
-        ("1", "LDO4", po), ("55", "LDO5", po), ("4", "VINT", po),
-    ]),
-    ("Status", [
-        ("9", "POR_B", oc), ("13", "IRQ_B", oc), ("6", "RTC_RESET_B", oc), ("7", "CLK_32K_OUT", o),
-    ]),
-    ("Level Translator", [("24", "SDAH", io), ("25", "SCLH", io), ("26", "SDAL", io), ("27", "SCLL", io)]),
+
+
+def col(groups):
+    """groups: [(heading, {row: pin})], row 0 = the unit's first pin row. Fills the
+    rows between pins with empty rows; a group's separator and heading take the two
+    rows above its first pin."""
+    out = []
+    for g, (heading, pins) in enumerate(groups):
+        start = min(pins)
+        end = min(groups[g + 1][1]) - 2 if g + 1 < len(groups) else max(pins) + 1
+        assert (g or start == 0) and max(pins) < end, heading
+        out.append((heading, [pins.get(r) for r in range(start, end)]))
+    return out
+
+
+UNITS = [
+    ("PCA9450C Bucks",
+     col([("Buck Inputs", {0: ("47", "INB26", pw), 12: ("34", "INB13", pw), 13: ("35", "INB13", pw),
+                           24: ("33", "INB13", pw), 33: ("17", "INB45", pw), 34: ("18", "INB45", pw),
+                           42: ("16", "INB45", pw), 51: ("48", "INB26", pw), 52: ("49", "INB26", pw)}),
+          ("Load Switch", {60: ("22", "SWIN", pw), 69: ("12", "SW_EN", i)})]),
+     col([("BUCK2", {0: ("45", "LX2", o), 1: ("46", "LX2", o), 8: ("44", "R_SNSP2", po)}),
+          ("BUCK1", {12: ("36", "LX1", o), 13: ("37", "LX1", o), 20: ("38", "R_SNSP1", po)}),
+          ("BUCK3", {24: ("31", "LX3", o), 25: ("32", "LX3", o), 27: ("30", "R_SNSP3_CFG", i)}),
+          ("BUCK4", {33: ("19", "LX4", o), 34: ("20", "LX4", o), 36: ("21", "BUCK4FB", po)}),
+          ("BUCK5", {42: ("15", "LX5", o), 45: ("14", "BUCK5FB", po)}),
+          ("BUCK6", {51: ("50", "LX6", o), 52: ("51", "LX6", o), 54: ("52", "BUCK6FB", po)}),
+          ("Load Switch", {60: ("23", "SWOUT", po)})])),
+    ("PCA9450C LDOs",
+     col([("Supply", {0: ("56", "INL1", pw)}),
+          ("Control", {36: ("29", "SD_VSEL", i)})]),
+     col([("LDOs", {0: ("3", "LDO1", po), 9: ("2", "LDO2", po), 18: ("54", "LDO3", po),
+                    27: ("1", "LDO4", po), 36: ("55", "LDO5", po)})])),
+    ("PCA9450C Control",
+     col([("Supply", {0: ("53", "VSYS", pw)}),
+          ("Control", {9: ("39", "PMIC_ON_REQ", i), 10: ("40", "PMIC_STBY_REQ", i), 18: ("8", "PMIC_RST_B", i),
+                       26: ("28", "WDOG_B", i)}),
+          ("I2C", {30: ("41", "SCL", i), 31: ("42", "SDA", io)}),
+          ("Level Shift", {35: ("27", "SCLL", io), 36: ("26", "SDAL", io), 37: ("25", "SCLH", io),
+                           38: ("24", "SDAH", io)}),
+          ("32 kHz Crystal", {42: ("10", "XTAL_IN", i), 47: ("11", "XTAL_OUT", o)})]),
+     col([("Int. Supply", {0: ("4", "VINT", po)}),
+          ("Status", {9: ("6", "RTC_RESET_B", oc), 10: ("9", "POR_B", oc), 11: ("13", "IRQ_B", oc),
+                      12: ("7", "CLK_32K_OUT", o)}),
+          ("Ground", {45: ("5", "AGND", pw), 46: ("43", "BUCK_AGND", pw), 47: ("57", "EP", pw)})])),
 ]

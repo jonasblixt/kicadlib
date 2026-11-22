@@ -2660,7 +2660,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 114.554 0)
+			(at 0 188.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2747,10 +2747,10 @@
 				)
 			)
 		)
-		(symbol "PCA9450CHN_0_1"
+		(symbol "PCA9450CHN_1_1"
 			(rectangle
-				(start 0 114.3)
-				(end 45.72 0)
+				(start 0 187.96)
+				(end 35.56 0)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -2761,19 +2761,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 109.22) (xy 45.72 109.22)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 88.9) (xy 22.86 88.9)
+					(xy 0 182.88) (xy 35.56 182.88)
 				)
 				(stroke
 					(width 0.254)
@@ -2785,7 +2773,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 55.88) (xy 22.86 55.88)
+					(xy 0 30.48) (xy 17.78 30.48)
 				)
 				(stroke
 					(width 0.254)
@@ -2797,7 +2785,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 43.18) (xy 22.86 43.18)
+					(xy 17.78 182.88) (xy 17.78 0)
 				)
 				(stroke
 					(width 0.254)
@@ -2809,7 +2797,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 22.86) (xy 22.86 22.86)
+					(xy 17.78 152.4) (xy 35.56 152.4)
 				)
 				(stroke
 					(width 0.254)
@@ -2821,7 +2809,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 12.7) (xy 22.86 12.7)
+					(xy 17.78 121.92) (xy 35.56 121.92)
 				)
 				(stroke
 					(width 0.254)
@@ -2833,7 +2821,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 109.22) (xy 22.86 0)
+					(xy 17.78 99.06) (xy 35.56 99.06)
 				)
 				(stroke
 					(width 0.254)
@@ -2845,7 +2833,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 50.8) (xy 45.72 50.8)
+					(xy 17.78 76.2) (xy 35.56 76.2)
 				)
 				(stroke
 					(width 0.254)
@@ -2857,7 +2845,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 30.48) (xy 45.72 30.48)
+					(xy 17.78 53.34) (xy 35.56 53.34)
 				)
 				(stroke
 					(width 0.254)
@@ -2869,7 +2857,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 15.24) (xy 45.72 15.24)
+					(xy 17.78 30.48) (xy 35.56 30.48)
 				)
 				(stroke
 					(width 0.254)
@@ -2877,18 +2865,10 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(text "Power"
-				(at 11.43 106.68 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
 				)
 			)
 			(text "Buck Inputs"
-				(at 11.43 86.36 0)
+				(at 8.89 180.34 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2896,279 +2876,79 @@
 				)
 			)
 			(text "Load Switch"
-				(at 11.43 53.34 0)
+				(at 8.89 27.94 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(text "Control"
-				(at 11.43 40.64 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "I2C"
-				(at 11.43 20.32 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "32 kHz Crystal"
-				(at 11.43 10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "PCA9450C PMIC"
-				(at 22.86 111.76 0)
+			(text "PCA9450C Bucks"
+				(at 17.78 185.42 0)
 				(effects
 					(font
 						(size 2.032 2.032)
 					)
 				)
 			)
-			(text "Bucks"
-				(at 34.29 106.68 0)
+			(text "BUCK2"
+				(at 26.67 180.34 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(text "LDOs"
-				(at 34.29 48.26 0)
+			(text "BUCK1"
+				(at 26.67 149.86 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(text "Status"
-				(at 34.29 27.94 0)
+			(text "BUCK3"
+				(at 26.67 119.38 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(text "Level Translator"
-				(at 34.29 12.7 0)
+			(text "BUCK4"
+				(at 26.67 96.52 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-		)
-		(symbol "PCA9450CHN_1_1"
-			(pin power_out line
-				(at 50.8 38.1 180)
-				(length 5.08)
-				(name "LDO4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
+			(text "BUCK5"
+				(at 26.67 73.66 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(pin power_out line
-				(at 50.8 43.18 180)
-				(length 5.08)
-				(name "LDO2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
+			(text "BUCK6"
+				(at 26.67 50.8 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(pin power_out line
-				(at 50.8 45.72 180)
-				(length 5.08)
-				(name "LDO1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_out line
-				(at 50.8 33.02 180)
-				(length 5.08)
-				(name "VINT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 96.52 0)
-				(length 5.08)
-				(name "AGND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin open_collector line
-				(at 50.8 20.32 180)
-				(length 5.08)
-				(name "RTC_RESET_B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 50.8 17.78 180)
-				(length 5.08)
-				(name "CLK_32K_OUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
+			(text "Load Switch"
+				(at 26.67 27.94 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)
 			(pin input line
-				(at -5.08 33.02 0)
-				(length 5.08)
-				(name "PMIC_RST_B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin open_collector line
-				(at 50.8 25.4 180)
-				(length 5.08)
-				(name "POR_B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 7.62 0)
-				(length 5.08)
-				(name "XTAL_IN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -5.08 5.08 0)
-				(length 5.08)
-				(name "XTAL_OUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 48.26 0)
+				(at -5.08 2.54 0)
 				(length 5.08)
 				(name "SW_EN"
 					(effects
@@ -3185,26 +2965,8 @@
 					)
 				)
 			)
-			(pin open_collector line
-				(at 50.8 22.86 180)
-				(length 5.08)
-				(name "IRQ_B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin power_out line
-				(at 50.8 63.5 180)
+				(at 40.64 63.5 180)
 				(length 5.08)
 				(name "BUCK5FB"
 					(effects
@@ -3222,7 +2984,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 66.04 180)
+				(at 40.64 71.12 180)
 				(length 5.08)
 				(name "LX5"
 					(effects
@@ -3240,7 +3002,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 63.5 0)
+				(at -5.08 71.12 0)
 				(length 5.08)
 				(name "INB45"
 					(effects
@@ -3258,7 +3020,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 60.96 0)
+				(at -5.08 93.98 0)
 				(length 5.08)
 				(name "INB45"
 					(effects
@@ -3276,7 +3038,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 58.42 0)
+				(at -5.08 91.44 0)
 				(length 5.08)
 				(name "INB45"
 					(effects
@@ -3294,7 +3056,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 76.2 180)
+				(at 40.64 93.98 180)
 				(length 5.08)
 				(name "LX4"
 					(effects
@@ -3312,7 +3074,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 73.66 180)
+				(at 40.64 91.44 180)
 				(length 5.08)
 				(name "LX4"
 					(effects
@@ -3330,7 +3092,7 @@
 				)
 			)
 			(pin power_out line
-				(at 50.8 71.12 180)
+				(at 40.64 86.36 180)
 				(length 5.08)
 				(name "BUCK4FB"
 					(effects
@@ -3348,7 +3110,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 50.8 0)
+				(at -5.08 25.4 0)
 				(length 5.08)
 				(name "SWIN"
 					(effects
@@ -3366,7 +3128,7 @@
 				)
 			)
 			(pin power_out line
-				(at -5.08 45.72 0)
+				(at 40.64 25.4 180)
 				(length 5.08)
 				(name "SWOUT"
 					(effects
@@ -3383,116 +3145,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 50.8 10.16 180)
-				(length 5.08)
-				(name "SDAH"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 50.8 7.62 180)
-				(length 5.08)
-				(name "SCLH"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "25"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 50.8 5.08 180)
-				(length 5.08)
-				(name "SDAL"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "26"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 50.8 2.54 180)
-				(length 5.08)
-				(name "SCLL"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "27"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -5.08 30.48 0)
-				(length 5.08)
-				(name "WDOG_B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "28"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 27.94 0)
-				(length 5.08)
-				(name "SD_VSEL"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "29"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 25.4 0)
+				(at 40.64 109.22 180)
 				(length 5.08)
 				(name "R_SNSP3_CFG"
 					(effects
@@ -3510,7 +3164,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 93.98 180)
+				(at 40.64 116.84 180)
 				(length 5.08)
 				(name "LX3"
 					(effects
@@ -3528,7 +3182,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 91.44 180)
+				(at 40.64 114.3 180)
 				(length 5.08)
 				(name "LX3"
 					(effects
@@ -3546,7 +3200,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 83.82 0)
+				(at -5.08 116.84 0)
 				(length 5.08)
 				(name "INB13"
 					(effects
@@ -3564,7 +3218,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 81.28 0)
+				(at -5.08 147.32 0)
 				(length 5.08)
 				(name "INB13"
 					(effects
@@ -3582,7 +3236,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 78.74 0)
+				(at -5.08 144.78 0)
 				(length 5.08)
 				(name "INB13"
 					(effects
@@ -3600,7 +3254,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 104.14 180)
+				(at 40.64 147.32 180)
 				(length 5.08)
 				(name "LX1"
 					(effects
@@ -3618,7 +3272,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 101.6 180)
+				(at 40.64 144.78 180)
 				(length 5.08)
 				(name "LX1"
 					(effects
@@ -3636,7 +3290,7 @@
 				)
 			)
 			(pin power_out line
-				(at 50.8 99.06 180)
+				(at 40.64 127 180)
 				(length 5.08)
 				(name "R_SNSP1"
 					(effects
@@ -3653,98 +3307,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 38.1 0)
-				(length 5.08)
-				(name "PMIC_ON_REQ"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "39"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 35.56 0)
-				(length 5.08)
-				(name "PMIC_STBY_REQ"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 17.78 0)
-				(length 5.08)
-				(name "SCL"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "41"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at -5.08 15.24 0)
-				(length 5.08)
-				(name "SDA"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "42"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 93.98 0)
-				(length 5.08)
-				(name "BUCK_AGND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "43"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin power_out line
-				(at 50.8 81.28 180)
+				(at 40.64 157.48 180)
 				(length 5.08)
 				(name "R_SNSP2"
 					(effects
@@ -3762,7 +3326,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 86.36 180)
+				(at 40.64 177.8 180)
 				(length 5.08)
 				(name "LX2"
 					(effects
@@ -3780,7 +3344,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 83.82 180)
+				(at 40.64 175.26 180)
 				(length 5.08)
 				(name "LX2"
 					(effects
@@ -3798,7 +3362,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 73.66 0)
+				(at -5.08 177.8 0)
 				(length 5.08)
 				(name "INB26"
 					(effects
@@ -3816,7 +3380,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 71.12 0)
+				(at -5.08 48.26 0)
 				(length 5.08)
 				(name "INB26"
 					(effects
@@ -3834,7 +3398,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 68.58 0)
+				(at -5.08 45.72 0)
 				(length 5.08)
 				(name "INB26"
 					(effects
@@ -3852,7 +3416,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 58.42 180)
+				(at 40.64 48.26 180)
 				(length 5.08)
 				(name "LX6"
 					(effects
@@ -3870,7 +3434,7 @@
 				)
 			)
 			(pin output line
-				(at 50.8 55.88 180)
+				(at 40.64 45.72 180)
 				(length 5.08)
 				(name "LX6"
 					(effects
@@ -3888,7 +3452,7 @@
 				)
 			)
 			(pin power_out line
-				(at 50.8 53.34 180)
+				(at 40.64 40.64 180)
 				(length 5.08)
 				(name "BUCK6FB"
 					(effects
@@ -3905,17 +3469,98 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -5.08 104.14 0)
+		)
+		(symbol "PCA9450CHN_2_1"
+			(rectangle
+				(start 0 187.96)
+				(end 30.48 83.82)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 182.88) (xy 30.48 182.88)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 91.44) (xy 15.24 91.44)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.24 182.88) (xy 15.24 83.82)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Supply"
+				(at 7.62 180.34 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Control"
+				(at 7.62 88.9 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "PCA9450C LDOs"
+				(at 15.24 185.42 0)
+				(effects
+					(font
+						(size 2.032 2.032)
+					)
+				)
+			)
+			(text "LDOs"
+				(at 22.86 180.34 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(pin power_out line
+				(at 35.56 109.22 180)
 				(length 5.08)
-				(name "VSYS"
+				(name "LDO4"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "53"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3924,7 +3569,61 @@
 				)
 			)
 			(pin power_out line
-				(at 50.8 40.64 180)
+				(at 35.56 154.94 180)
+				(length 5.08)
+				(name "LDO2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 35.56 177.8 180)
+				(length 5.08)
+				(name "LDO1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 86.36 0)
+				(length 5.08)
+				(name "SD_VSEL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 35.56 132.08 180)
 				(length 5.08)
 				(name "LDO3"
 					(effects
@@ -3942,7 +3641,7 @@
 				)
 			)
 			(pin power_out line
-				(at 50.8 35.56 180)
+				(at 35.56 86.36 180)
 				(length 5.08)
 				(name "LDO5"
 					(effects
@@ -3960,7 +3659,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 101.6 0)
+				(at -5.08 177.8 0)
 				(length 5.08)
 				(name "INL1"
 					(effects
@@ -3977,8 +3676,549 @@
 					)
 				)
 			)
+		)
+		(symbol "PCA9450CHN_3_1"
+			(rectangle
+				(start 0 187.96)
+				(end 40.64 55.88)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 182.88) (xy 40.64 182.88)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 160.02) (xy 20.32 160.02)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 106.68) (xy 20.32 106.68)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 93.98) (xy 20.32 93.98)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 76.2) (xy 20.32 76.2)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 20.32 182.88) (xy 20.32 55.88)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 20.32 160.02) (xy 40.64 160.02)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 20.32 68.58) (xy 40.64 68.58)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Supply"
+				(at 10.16 180.34 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Control"
+				(at 10.16 157.48 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "I2C"
+				(at 10.16 104.14 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Level Shift"
+				(at 10.16 91.44 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "32 kHz Crystal"
+				(at 10.16 73.66 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "PCA9450C Control"
+				(at 20.32 185.42 0)
+				(effects
+					(font
+						(size 2.032 2.032)
+					)
+				)
+			)
+			(text "Int. Supply"
+				(at 30.48 180.34 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Status"
+				(at 30.48 157.48 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Ground"
+				(at 30.48 66.04 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(pin power_out line
+				(at 45.72 177.8 180)
+				(length 5.08)
+				(name "VINT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
-				(at -5.08 91.44 0)
+				(at 45.72 63.5 180)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 45.72 154.94 180)
+				(length 5.08)
+				(name "RTC_RESET_B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 45.72 147.32 180)
+				(length 5.08)
+				(name "CLK_32K_OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 132.08 0)
+				(length 5.08)
+				(name "PMIC_RST_B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 45.72 152.4 180)
+				(length 5.08)
+				(name "POR_B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 71.12 0)
+				(length 5.08)
+				(name "XTAL_IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -5.08 58.42 0)
+				(length 5.08)
+				(name "XTAL_OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 45.72 149.86 180)
+				(length 5.08)
+				(name "IRQ_B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 81.28 0)
+				(length 5.08)
+				(name "SDAH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 83.82 0)
+				(length 5.08)
+				(name "SCLH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 86.36 0)
+				(length 5.08)
+				(name "SDAL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 88.9 0)
+				(length 5.08)
+				(name "SCLL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 111.76 0)
+				(length 5.08)
+				(name "WDOG_B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 154.94 0)
+				(length 5.08)
+				(name "PMIC_ON_REQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 152.4 0)
+				(length 5.08)
+				(name "PMIC_STBY_REQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 101.6 0)
+				(length 5.08)
+				(name "SCL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 99.06 0)
+				(length 5.08)
+				(name "SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 45.72 60.96 180)
+				(length 5.08)
+				(name "BUCK_AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 177.8 0)
+				(length 5.08)
+				(name "VSYS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 45.72 58.42 180)
 				(length 5.08)
 				(name "EP"
 					(effects
