@@ -10,8 +10,8 @@
 #   UNITS  list of units, each a dict:
 #     size    half the height of the triangle in mm, a multiple of 2.54. The
 #             triangle points right, is centred on the origin and is as wide
-#             as it is high. None: no triangle, for a unit with only the
-#             supply pins of a multi-channel part.
+#             as it is high. Multi-channel parts: one unit per channel, the
+#             supply pins on the first.
 #     mark    optional text inside, as (text, x, y), e.g. ("x1", -2.54, 0)
 #     left    list of (number, name, type, y)
 #     right   the same; the output is at y = 0, on the tip, with the name ""

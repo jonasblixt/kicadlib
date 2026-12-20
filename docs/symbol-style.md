@@ -69,8 +69,9 @@ differences:
    because there is no room in the tip.
 4. **NC pins** are hidden `no_connect` pins that end inside the body.
 5. **Reference and Value** at the top right, above the sloping edge.
-6. **Several channels:** one triangle per unit, and one more unit for the
-   supply pins.
+6. **Several channels:** one triangle per unit, with the supply pins on the
+   first unit (unit A). No separate unit for the supplies. Reference
+   symbol: `analog/OPA2140`.
 7. **Buffers** have `x1` in the body.
 
 `scripting/gen_amp_symbol.py` draws them. The steps are the same as below.
