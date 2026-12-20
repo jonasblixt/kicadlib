@@ -1,5 +1,6 @@
 # Imports Murata BLM-series ferrite EMI suppression bead data (Murata's
-# own product-table CSV export, split across four files) into a KiCad
+# own product-table CSV export, split across four files, plus one file of
+# single parts) into a KiCad
 # database-library SQLite file.
 #
 # This is a plain 2-terminal signal/power-line EMI bead - NAMING.md's
@@ -18,6 +19,10 @@
 #   - bead_emi_murata_blm_2.csv (31 rows): mostly 0805 (BLM21* series)
 #   - bead_emi_murata_blm_3.csv (4 rows):  1206 (BLM31SN series)
 #   - bead_emi_murata_blm_4.csv (30 rows): 0805 (BLM21PG series)
+#   - bead_emi_murata_blm_5.csv (1 row):   single parts typed in by hand in
+#     the same columns: BLM18KG601SN1 (added 2026-12-20; 600 Ohm +-25 %,
+#     0.15 Ohm max. per the Murata data sheet, 1.3 A per the distributors'
+#     listings of the SN1D reel version)
 #
 # FOOTPRINT: per Jonas's explicit direction, this uses KiCad's own
 # standard EIA chip-inductor footprints from Inductor_SMD.pretty (same
