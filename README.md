@@ -103,7 +103,7 @@ Grouped by what the part does, not by who makes it:
 | `diode_misc` | Diodes not covered by a database library |
 | `led` | LEDs and LED drivers |
 | `conn` | Connectors, card sockets, headers |
-| `switch` | Switches |
+| `switch` | Switches, relays |
 | `cap_misc`, `ind_misc`, `res_misc` | One-off passives outside the database libraries |
 
 Every symbol's **Footprint** field names its footprint with a library
