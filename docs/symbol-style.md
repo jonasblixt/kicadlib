@@ -1,7 +1,7 @@
 # IC symbol style
 
-Every IC symbol in the hand-maintained libraries (`library/*.kicad_sym`)
-uses this style: a single-unit box with non-functional graphics (a title
+Every IC symbol in the hand-maintained libraries (`library/*.kicad_sym`),
+except [amplifiers](#amplifiers), uses this style: a single-unit box with non-functional graphics (a title
 band, a centre divider and labelled pin groups) that show what the part
 is and how its pins are organised. Reference symbols: `cpu/MCXN247VKLT`
 (the canonical one), `analog/TAS2770`, and the generated
@@ -51,6 +51,29 @@ Set down 2026-11-01 at Jonas's request.
    left/top justified. Hidden: Footprint (with library nickname),
    Datasheet (manufacturer URL), Description, Manufacturer, Part Number
    (orderable code, packing suffix included), `ki_fp_filters`.
+
+## Amplifiers
+
+Op amps, buffers and comparators are drawn as a triangle, not as a box.
+Set down 2026-12-20 at Jonas's request. Reference symbol: `analog/BUF802`.
+Rules 8 (pin types, every pin once) and 9 (fields) apply, with these
+differences:
+
+1. **Body.** A triangle that points right, as wide as it is high, outline
+   0.254 mm, no fill. No title band, divider or groups.
+2. **Pins.** Inputs on the left, the output on the tip, positive supplies on
+   the top edge, negative supplies, bias pins and the exposed pad on the
+   bottom edge. Left and right pins are 2.54 mm long. The top and bottom
+   pins end on a common line.
+3. **Names.** As in the datasheet, offset 0.762. The output has no name,
+   because there is no room in the tip.
+4. **NC pins** are hidden `no_connect` pins that end inside the body.
+5. **Reference and Value** at the top right, above the sloping edge.
+6. **Several channels:** one triangle per unit, and one more unit for the
+   supply pins.
+7. **Buffers** have `x1` in the body.
+
+`scripting/gen_amp_symbol.py` draws them. The steps are the same as below.
 
 ## How to make one
 

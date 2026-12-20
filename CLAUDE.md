@@ -69,7 +69,8 @@ part's function, a centre divider, and labelled pin groups separated by
 lines in each column (reference: `cpu/MCXN247VKLT`). Generate new ones
 with `scripting/gen_ic_symbol.py` from a spec in `scripting/ic_symbols/`,
 let `kicad-cli sym upgrade --force` serialize the library, and render the
-symbol to check it before delivering.
+symbol to check it before delivering. Op amps, buffers and comparators are
+drawn as a triangle instead (`scripting/gen_amp_symbol.py`, same spec folder).
 
 No CAD library (cadquery, FreeCAD, pythonocc) or network access to fetch
 pre-built 3D models is available in a Claude session's sandbox, and PyPI

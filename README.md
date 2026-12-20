@@ -97,7 +97,7 @@ Grouped by what the part does, not by who makes it:
 | `comm` | Radios, modules, antennas, RF parts, transceivers |
 | `interface` | PHYs, level shifters, optical links, bus interfaces |
 | `logic` | Logic gates, buffers, translators |
-| `analog` | Converters, audio amplifiers, sensors |
+| `analog` | Converters, op amps, buffers, comparators, audio amplifiers, sensors |
 | `driver` | Motor and relay drivers |
 | `transistor` | Discrete transistors, optocouplers, solid-state relays |
 | `diode_misc` | Diodes not covered by a database library |
