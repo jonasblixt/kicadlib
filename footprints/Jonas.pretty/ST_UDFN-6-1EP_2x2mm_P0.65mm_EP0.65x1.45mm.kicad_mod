@@ -249,4 +249,15 @@
 		(uuid "f54126ba-41ff-4ca2-8b93-26d1c1896595")
 	)
 	(embedded_fonts no)
+	(model "${JONAS_KICADLIB}/footprints/Jonas.3dshapes/ST_UDFN-6-1EP_2x2mm_P0.65mm_EP0.65x1.45mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
