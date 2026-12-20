@@ -8378,7 +8378,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm"
+		(property "Footprint" "Jonas:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8753,7 +8753,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm"
+		(property "Footprint" "Jonas:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -835,6 +835,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `ST_UDFN-6-1EP_2x2mm_P0.65mm_EP0.65x1.45mm` (STTS22H temperature sensor) - drawn 2026-12-20 from ST DS12606 Rev 8, Figures 9 and 10. Check: pin 1 top left (ST draws it bottom left); ST draws one merged solder mask opening over the exposed pad and the six pads (0.1 around each), here every pad has the board's own mask margin; paste on the exposed pad is two apertures, 70 %, own choice; pad 7 is our number for the exposed pad. No 3D model yet
 - [ ] `Omron_G6K-2F-Y` (G6K-2F-Y, G6KU-2F-Y) - copied 2026-12-20 from the KiCad stock footprint Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
 - [ ] `Texas_RGT0016C_VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm` (BUF802) - copied 2026-12-20 from the KiCad stock footprint Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
+- [ ] `Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm` (TPS7A4901, TPS7A3001) - copied 2026-12-20 from the KiCad stock footprint Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
 
 ### 3D models
 
@@ -881,6 +882,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `Wurth_331246501860.step` - Wurth's own STEP (Download_STP_331246501860 rev1, supplied by Jonas 2026-11-22), at the unloaded height 6.0 - `3cbc809`
 - [ ] `Omron_G6K-2F-Y.step` - from Ultra Librarian (ul_G6K-2F-Y-T1.zip, supplied by Jonas 2026-12-20). The G6KU-2F-Y-T1 file has the same geometry, so one model serves both relays
 - [ ] `Texas_RGT0016C_VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.step` - from Ultra Librarian (ul_BUF802IRGTR.zip, supplied by Jonas 2026-12-20), drawing RGT0016C
+- [ ] `Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm.step` - from Ultra Librarian (ul_TPS7A4901DGNR.zip, supplied by Jonas 2026-12-20), drawing DGN0008G. DGN0008D and DGN0008G have the same outline and land pattern; only the exposed pad of the part differs
 
 ### 3D model placements
 
@@ -941,6 +943,7 @@ Every footprint where Claude placed or adjusted a 3D model (model file, offset, 
 - [ ] `Wurth_331246501860`: `Wurth_331246501860.step` offset (-2.779, 0, -14.457), rotate (-90, 0, 180) (vendor STEP: X length with the foot end at -4.429 and the loop end at 0.57, Y height with the foot at 14.457, Z width centred on 0. Measured with an STL export of a test board: X -3.35 to 1.65, Y +-1.3, 5.95 above the board, flat top of the arm at X -0.4 to 1.65; rendered on the UPM V2 board: foot on the pad, loop inboard) - `3cbc809`
 - [ ] `Omron_G6K-2F-Y`: `Omron_G6K-2F-Y.step` offset (0, 3.8, 0), rotate (-90, 0, 90) (model: X length with pins 1/8 at 0, Y height, Z width. Measured with an STL export of a test board: pins 0.5 wide centred on the pads within 0.01, lead span 7.8, 5.2 above the board; rendered top and iso: the recessed bar is at the pin 1/8 end)
 - [ ] `Texas_RGT0016C_VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm`: `Texas_RGT0016C_VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm.step` identity transform (leads on the pads, 1.0 above the board, pin 1 chamfer of the exposed pad at pad 1; measured with an STL export of a test board and rendered top and iso)
+- [ ] `Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm`: `Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm.step` offset (0, 0, -0.03) (the model floats 0.03 above the board without it; index mark at pin 1; measured with an STL export of a test board and rendered top and iso)
 
 ## F9. 3D model placement check (2026-10-20)
 

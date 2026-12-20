@@ -11,7 +11,7 @@ NAME = "TPS7A3001"
 TITLE = "Negative LDO Regulator"
 PINCOUNT = 9
 PROPS = {
-    "Footprint": "Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm",
+    "Footprint": "Jonas:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm",
     "Datasheet": "https://www.ti.com/lit/ds/symlink/tps7a30.pdf",
     "Description": "Low-noise negative linear regulator, 200 mA, -3 V to -35 V input, -1.18 V to -33 V adjustable output, 14 uVrms (20 Hz to 20 kHz), enable, HVSSOP-8",
     "Manufacturer": "TI",
