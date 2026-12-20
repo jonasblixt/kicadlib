@@ -833,6 +833,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `TDK_ANT162442DT-2001A2` (TDK dual-band 2.4/5 GHz chip antenna, 1.6x0.8 mm, chip lands only) - generated 2026-11-21 by `scripting/gen_tdk_ant162442dt.py` from the TDK data sheet Ver. 9.0 (Dec. 2024) p.8. Check: 4 lands (ends 1/4, feed lands 2 = terminals 2+3, 5 = 5+6); solder-mask-defined end openings drawn as F.Mask rectangles (pads carry no F.Mask); TDK stencil apertures - `3cbc809`
 - [ ] `TDK_ANT162442DT-2001A2_Antenna_8x5mm` (the chip plus TDK's standard antenna pattern, required by the Panasonic PAN9019A grant) - generated 2026-11-21 by `scripting/gen_tdk_ant162442dt.py` from TDK Ver. 9.0 p.8 and the PAN9019 Module Integration Guide Rev. 1.0 pp.18-19 (they agree). Check: chip at X 6.15 / Y 0.88 in the 8x5 area (derived: 0.9 gap between arm and 5 GHz piece = the land's 0.9, centre of the 0.76 tab height), the 0.45 x 0.11 tabs under the end lands, feed strip 0.6 from the lower feed land to the area's lower edge, bottom strip + 5 plated D0.2 holes (pad 0.4, unused layers removed), keep-out rule area on all copper layers, Ft/Mt markers on F.Fab; compare with Panasonic's DXF when it arrives - `3cbc809`
 - [ ] `ST_UDFN-6-1EP_2x2mm_P0.65mm_EP0.65x1.45mm` (STTS22H temperature sensor) - drawn 2026-12-20 from ST DS12606 Rev 8, Figures 9 and 10. Check: pin 1 top left (ST draws it bottom left); ST draws one merged solder mask opening over the exposed pad and the six pads (0.1 around each), here every pad has the board's own mask margin; paste on the exposed pad is two apertures, 70 %, own choice; pad 7 is our number for the exposed pad. No 3D model yet
+- [ ] `Omron_G6K-2F-Y` (G6K-2F-Y, G6KU-2F-Y) - copied 2026-12-20 from the KiCad stock footprint Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
 
 ### 3D models
 
@@ -877,6 +878,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `Samtec_HTSW-104-08-L-S_EdgeMount.step` - Samtec's own STEP (TraceParts, HTSW-104-08-S-S, part version 1.1.1, supplied by Jonas 2026-11-19; -S plating, same geometry as -L) - `3cbc809`
 - [ ] `Wurth_331256381840.step` - Wurth's own STEP (Download_STP_WE-SECF-331256381840 rev1, supplied by Jonas 2026-11-22), at the unloaded height 4.0 - `3cbc809`
 - [ ] `Wurth_331246501860.step` - Wurth's own STEP (Download_STP_331246501860 rev1, supplied by Jonas 2026-11-22), at the unloaded height 6.0 - `3cbc809`
+- [ ] `Omron_G6K-2F-Y.step` - from Ultra Librarian (ul_G6K-2F-Y-T1.zip, supplied by Jonas 2026-12-20). The G6KU-2F-Y-T1 file has the same geometry, so one model serves both relays
 
 ### 3D model placements
 
@@ -935,6 +937,7 @@ Every footprint where Claude placed or adjusted a 3D model (model file, offset, 
 - [ ] `Samtec_HTSW-104-08-L-S_EdgeMount`: `Samtec_HTSW-104-08-L-S_EdgeMount.step` offset (-3.81, 3.33, 0.35), rotate (180, 0, 0) (vendor STEP: pins along X at 0 to 7.62, posts +Y, insulator Y -2.54 to 0, pin centre line Z 0; turned so the tails point into the board, insulator 5.87 to 3.33 mm inside the PCB edge, post tips 2.51 beyond it, pin centre 0.35 mm above the board. Measured with an STL export on the UPM V2 board (tails on the pads, 0.05 above the board; insulator and post tips where drawn) and rendered iso in a notched edge. The part is symmetric, so pin 1 cannot be told from the model) - `3cbc809`
 - [ ] `Wurth_331256381840`: `Wurth_331256381840.step` offset (11.571, 0.7, -15.766), rotate (-90, 0, 180) (vendor STEP: X length with the foot end at 10.371 and the loop end at 14.04, Y height with the foot at 15.766, Z width centred on -0.7. Measured with an STL export of a test board: X -2.55 to 1.2, Y +-1.25, 4.01 above the board, top of the arm at X -0.5 to 1.2; rendered from the side: foot on the pad, loop towards -X) - `3cbc809`
 - [ ] `Wurth_331246501860`: `Wurth_331246501860.step` offset (-2.779, 0, -14.457), rotate (-90, 0, 180) (vendor STEP: X length with the foot end at -4.429 and the loop end at 0.57, Y height with the foot at 14.457, Z width centred on 0. Measured with an STL export of a test board: X -3.35 to 1.65, Y +-1.3, 5.95 above the board, flat top of the arm at X -0.4 to 1.65; rendered on the UPM V2 board: foot on the pad, loop inboard) - `3cbc809`
+- [ ] `Omron_G6K-2F-Y`: `Omron_G6K-2F-Y.step` offset (0, 3.8, 0), rotate (-90, 0, 90) (model: X length with pins 1/8 at 0, Y height, Z width. Measured with an STL export of a test board: pins 0.5 wide centred on the pads within 0.01, lead span 7.8, 5.2 above the board; rendered top and iso: the recessed bar is at the pin 1/8 end)
 
 ## F9. 3D model placement check (2026-10-20)
 
