@@ -839,6 +839,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm` (DRV8838) - copied 2026-12-20 from the KiCad stock footprint Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
 - [ ] `Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal` (504050-1091) - copied 2026-12-20 from the KiCad stock footprint Connector_Molex:Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
 - [ ] `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal` (504050-0491) - copied 2026-12-20 from the KiCad stock footprint Connector_Molex:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
+- [ ] `Wurth_61612002121503` (WR-SMB jack) - copied 2026-12-20 from the KiCad stock footprint Connector_Coaxial:SMB_Jack_Vertical, pads, silk and courtyard unchanged; only the name, descr, fields and 3D model differ
 
 ### 3D models
 
@@ -890,6 +891,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `ST_UDFN-6-1EP_2x2mm_P0.65mm_EP0.65x1.45mm.step` - from Ultra Librarian (ul_STTS22HTR.zip, supplied by Jonas 2026-12-20)
 - [ ] `Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal.step` - Molex's own STEP (TraceParts, part version 1.0.2, supplied by Jonas 2026-12-20)
 - [ ] `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal.step` - Molex's own STEP (TraceParts, part version 1.0.2, supplied by Jonas 2026-12-20)
+- [ ] `Wurth_61612002121503.step` - Wurth's own STEP (STEP_61612002121503 rev1, supplied by Jonas 2026-12-20)
 
 ### 3D model placements
 
@@ -955,6 +957,7 @@ Every footprint where Claude placed or adjusted a 3D model (model file, offset, 
 - [ ] `ST_UDFN-6-1EP_2x2mm_P0.65mm_EP0.65x1.45mm`: `ST_UDFN-6-1EP_2x2mm_P0.65mm_EP0.65x1.45mm.step` identity transform (leads on the pads, pin 1 mark at pad 1; measured with an STL export of a test board and rendered top and iso)
 - [ ] `Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal`: `Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal.step` offset (6.75, -5.345, 0) (the triangle in the top of the housing is at pad 1; feet and tabs on the pads, 2.0 above the board; measured with an STL export of a test board and rendered top and iso)
 - [ ] `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal`: `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal.step` offset (2.25, -5.345, 0) (as the 10-pin one, triangle at pad 1)
+- [ ] `Wurth_61612002121503`: `Wurth_61612002121503.step` identity transform. The STEP's z = 0 is the body underside (7.56 mm above, 3.94 mm below, as the data sheet); the part is symmetric, so the rotation does not matter
 
 ## F9. 3D model placement check (2026-10-20)
 
