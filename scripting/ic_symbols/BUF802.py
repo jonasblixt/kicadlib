@@ -16,19 +16,19 @@
 # float, and the pad is isolated: all passive, so the ERC accepts both modes.
 # NC (9, 13, 16): "Do not connect"; hidden no_connect pins.
 # OUT (11) has no name in the symbol: there is no room for it in the tip.
-# Footprint: stock, EP 1.68 x 1.68 mm as in RGT0016C. Its pads are 0.825 x
+# Footprint: stock pads, EP 1.68 x 1.68 mm as in RGT0016C. Its pads are 0.825 x
 # 0.25 mm, TI's example has 0.6 x 0.24 mm: the stock pads reach 0.175 mm
 # further out and 0.05 mm further in, with 0.21 mm to the exposed pad.
 NAME = "BUF802"
 PINCOUNT = 17
 PROPS = {
-    "Footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+    "Footprint": "Jonas:Texas_RGT0016C_VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
     "Datasheet": "https://www.ti.com/lit/ds/symlink/buf802.pdf",
     "Description": "JFET-input unity-gain buffer, 3.1 GHz, 2.3 nV/rtHz, adjustable bias current, output clamp, buffer or composite loop mode, VQFN-16 3x3 mm",
     "Manufacturer": "TI",
     "Part Number": "BUF802IRGTR",
     "ki_keywords": "buffer jfet high-impedance composite-loop",
-    "ki_fp_filters": "VQFN*1EP*3x3mm*P0.5mm*",
+    "ki_fp_filters": "*VQFN*1EP*3x3mm*P0.5mm*",
 }
 UNITS = [{
     "size": 15.24,
