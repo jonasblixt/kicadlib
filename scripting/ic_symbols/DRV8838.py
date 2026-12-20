@@ -7,7 +7,7 @@ NAME = "DRV8838"
 TITLE = "H-Bridge Driver"
 PINCOUNT = 9
 PROPS = {
-    "Footprint": "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
+    "Footprint": "Jonas:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
     "Datasheet": "https://www.ti.com/lit/ds/symlink/drv8838.pdf",
     "Description": "H-bridge driver, 1.8 A, phase/enable inputs, motor supply 0 to 11 V, logic supply 1.8 V to 7 V, sleep mode, WSON-8 2x2 mm",
     "Manufacturer": "TI",
