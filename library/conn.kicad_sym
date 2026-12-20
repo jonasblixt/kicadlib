@@ -8035,7 +8035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal"
+		(property "Footprint" "Jonas:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8230,7 +8230,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal"
+		(property "Footprint" "Jonas:Molex_Pico-Lock_504050-1091_1x10-1MP_P1.50mm_Horizontal"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
