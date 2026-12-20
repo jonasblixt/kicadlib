@@ -362,7 +362,7 @@
 		(symbol "74CBTLV3253_0_1"
 			(rectangle
 				(start 0 45.72)
-				(end 45.72 0)
+				(end 27.94 0)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -373,19 +373,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 40.64) (xy 45.72 40.64)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 27.94) (xy 22.86 27.94)
+					(xy 0 40.64) (xy 27.94 40.64)
 				)
 				(stroke
 					(width 0.254)
@@ -397,7 +385,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 40.64) (xy 22.86 0)
+					(xy 4.064 30.48) (xy 5.842 30.48)
 				)
 				(stroke
 					(width 0.254)
@@ -409,7 +397,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 20.32) (xy 45.72 20.32)
+					(xy 4.064 15.24) (xy 5.842 15.24)
 				)
 				(stroke
 					(width 0.254)
@@ -419,50 +407,499 @@
 					(type none)
 				)
 			)
-			(text "Power"
-				(at 11.43 38.1 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+			(polyline
+				(pts
+					(xy 4.064 5.08) (xy 11.43 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
 				)
 			)
-			(text "Control"
-				(at 11.43 25.4 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+			(polyline
+				(pts
+					(xy 4.064 2.54) (xy 11.43 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
 				)
 			)
-			(text "Dual 4:1 FET Switch"
-				(at 22.86 43.18 0)
+			(polyline
+				(pts
+					(xy 5.588 25.4) (xy 8.255 25.4) (xy 8.255 31.18)
+				)
+				(stroke
+					(width 0)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.588 10.16) (xy 8.255 10.16) (xy 8.255 15.94)
+				)
+				(stroke
+					(width 0)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 6.35 30.48)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 6.35 15.24)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.818 30.6776) (xy 9.96 32.004)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.818 15.4376) (xy 9.96 16.764)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 30.48)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 15.24)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.668 30.48) (xy 12.192 30.48)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.668 15.24) (xy 12.192 15.24)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 11.43 6.35)
+				(end 19.05 1.27)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 12.7 30.48)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 12.7 15.24)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.0592 30.8392) (xy 17.4208 35.2008)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.0592 15.5992) (xy 17.4208 19.9608)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.24 6.35) (xy 15.24 33.02)
+				)
+				(stroke
+					(width 0)
+					(type dash)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 35.56)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 33.02)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 27.94)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 25.4)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 20.32)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 17.78)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 12.7)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.78 10.16)
+				(radius 0.508)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 35.56) (xy 22.606 35.56)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 33.02) (xy 22.606 33.02)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 27.94) (xy 22.606 27.94)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 25.4) (xy 22.606 25.4)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 20.32) (xy 22.606 20.32)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 17.78) (xy 22.606 17.78)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 12.7) (xy 22.606 12.7)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 18.288 10.16) (xy 22.606 10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Dual 4:1 Switch"
+				(at 13.97 43.18 0)
 				(effects
 					(font
 						(size 2.032 2.032)
 					)
 				)
 			)
-			(text "Switch 1"
-				(at 34.29 38.1 0)
+			(text "1 of 4"
+				(at 15.24 3.81 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(text "Switch 2"
-				(at 34.29 17.78 0)
+			(text "S1 S0"
+				(at 20.447 38.1 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "00"
+				(at 20.447 36.46 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "01"
+				(at 20.447 33.92 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "10"
+				(at 20.447 28.84 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "11"
+				(at 20.447 26.3 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "S1 S0"
+				(at 20.447 22.86 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "00"
+				(at 20.447 21.22 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "01"
+				(at 20.447 18.68 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "10"
+				(at 20.447 13.6 0)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(text "11"
+				(at 20.447 11.06 0)
+				(effects
+					(font
+						(size 1.016 1.016)
 					)
 				)
 			)
 		)
 		(symbol "74CBTLV3253_1_1"
 			(pin input line
-				(at -5.08 15.24 0)
+				(at -5.08 25.4 0)
 				(length 5.08)
 				(name "~{1OE}"
 					(effects
@@ -480,7 +917,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 20.32 0)
+				(at -5.08 2.54 0)
 				(length 5.08)
 				(name "S1"
 					(effects
@@ -498,7 +935,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 22.86 180)
+				(at 33.02 25.4 180)
 				(length 5.08)
 				(name "1B4"
 					(effects
@@ -516,7 +953,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 25.4 180)
+				(at 33.02 27.94 180)
 				(length 5.08)
 				(name "1B3"
 					(effects
@@ -534,7 +971,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 27.94 180)
+				(at 33.02 33.02 180)
 				(length 5.08)
 				(name "1B2"
 					(effects
@@ -552,7 +989,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 30.48 180)
+				(at 33.02 35.56 180)
 				(length 5.08)
 				(name "1B1"
 					(effects
@@ -570,7 +1007,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 35.56 180)
+				(at -5.08 30.48 0)
 				(length 5.08)
 				(name "1A"
 					(effects
@@ -588,7 +1025,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 30.48 0)
+				(at 33.02 2.54 180)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -606,7 +1043,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 15.24 180)
+				(at -5.08 15.24 0)
 				(length 5.08)
 				(name "2A"
 					(effects
@@ -624,7 +1061,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 10.16 180)
+				(at 33.02 20.32 180)
 				(length 5.08)
 				(name "2B1"
 					(effects
@@ -642,7 +1079,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 7.62 180)
+				(at 33.02 17.78 180)
 				(length 5.08)
 				(name "2B2"
 					(effects
@@ -660,7 +1097,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 5.08 180)
+				(at 33.02 12.7 180)
 				(length 5.08)
 				(name "2B3"
 					(effects
@@ -678,7 +1115,7 @@
 				)
 			)
 			(pin passive line
-				(at 50.8 2.54 180)
+				(at 33.02 10.16 180)
 				(length 5.08)
 				(name "2B4"
 					(effects
@@ -696,7 +1133,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 22.86 0)
+				(at -5.08 5.08 0)
 				(length 5.08)
 				(name "S0"
 					(effects
@@ -714,7 +1151,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 12.7 0)
+				(at -5.08 10.16 0)
 				(length 5.08)
 				(name "~{2OE}"
 					(effects
@@ -732,7 +1169,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 35.56 0)
+				(at 33.02 5.08 180)
 				(length 5.08)
 				(name "VCC"
 					(effects

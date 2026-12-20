@@ -8,6 +8,10 @@ is and how its pins are organised. Reference symbols: `cpu/MCXN247VKLT`
 `cpu/STM32U575RIT6` and `analog/ISM330BX`. Passives, connectors and other
 simple parts keep their plain symbols.
 
+An analog switch or multiplexer can show its switches in the body instead of
+pin groups, when that explains the part better: `logic/74CBTLV3253` (Jonas,
+2026-12-20), drawn by `scripting/gen_74cbtlv3253_symbol.py`.
+
 Set down 2026-11-01 at Jonas's request.
 
 ## Rules
