@@ -10,7 +10,11 @@ simple parts keep their plain symbols.
 
 An analog switch or multiplexer can show its switches in the body instead of
 pin groups, when that explains the part better: `logic/74CBTLV3253` (Jonas,
-2026-12-20), drawn by `scripting/gen_74cbtlv3253_symbol.py`.
+2026-12-20), drawn by `scripting/gen_74cbtlv3253_symbol.py`. Likewise a
+small logic part can show its logic symbol: `logic/74LVC1G123` draws the
+data sheet's logic symbol (input buffers, trigger gate, monostable) and
+`logic/SN74LVC1G74` a standard D flip-flop (Jonas, 2026-12-21), both by
+`scripting/gen_logic_block_symbols.py`.
 
 Set down 2026-11-01 at Jonas's request.
 

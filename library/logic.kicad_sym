@@ -639,7 +639,7 @@
 				)
 			)
 			(circle
-				(center 17.78 27.94)
+				(center 17.78 30.48)
 				(radius 0.508)
 				(stroke
 					(width 0.254)
@@ -650,7 +650,7 @@
 				)
 			)
 			(circle
-				(center 17.78 25.4)
+				(center 17.78 27.94)
 				(radius 0.508)
 				(stroke
 					(width 0.254)
@@ -683,7 +683,7 @@
 				)
 			)
 			(circle
-				(center 17.78 12.7)
+				(center 17.78 15.24)
 				(radius 0.508)
 				(stroke
 					(width 0.254)
@@ -694,7 +694,7 @@
 				)
 			)
 			(circle
-				(center 17.78 10.16)
+				(center 17.78 12.7)
 				(radius 0.508)
 				(stroke
 					(width 0.254)
@@ -730,7 +730,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.288 27.94) (xy 22.606 27.94)
+					(xy 18.288 30.48) (xy 22.606 30.48)
 				)
 				(stroke
 					(width 0.254)
@@ -742,7 +742,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.288 25.4) (xy 22.606 25.4)
+					(xy 18.288 27.94) (xy 22.606 27.94)
 				)
 				(stroke
 					(width 0.254)
@@ -778,7 +778,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.288 12.7) (xy 22.606 12.7)
+					(xy 18.288 15.24) (xy 22.606 15.24)
 				)
 				(stroke
 					(width 0.254)
@@ -790,7 +790,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.288 10.16) (xy 22.606 10.16)
+					(xy 18.288 12.7) (xy 22.606 12.7)
 				)
 				(stroke
 					(width 0.254)
@@ -841,7 +841,7 @@
 				)
 			)
 			(text "10"
-				(at 20.447 28.84 0)
+				(at 20.447 31.38 0)
 				(effects
 					(font
 						(size 1.016 1.016)
@@ -849,7 +849,7 @@
 				)
 			)
 			(text "11"
-				(at 20.447 26.3 0)
+				(at 20.447 28.84 0)
 				(effects
 					(font
 						(size 1.016 1.016)
@@ -881,7 +881,7 @@
 				)
 			)
 			(text "10"
-				(at 20.447 13.6 0)
+				(at 20.447 16.14 0)
 				(effects
 					(font
 						(size 1.016 1.016)
@@ -889,7 +889,7 @@
 				)
 			)
 			(text "11"
-				(at 20.447 11.06 0)
+				(at 20.447 13.6 0)
 				(effects
 					(font
 						(size 1.016 1.016)
@@ -935,7 +935,7 @@
 				)
 			)
 			(pin passive line
-				(at 33.02 25.4 180)
+				(at 33.02 27.94 180)
 				(length 5.08)
 				(name "1B4"
 					(effects
@@ -953,7 +953,7 @@
 				)
 			)
 			(pin passive line
-				(at 33.02 27.94 180)
+				(at 33.02 30.48 180)
 				(length 5.08)
 				(name "1B3"
 					(effects
@@ -1097,7 +1097,7 @@
 				)
 			)
 			(pin passive line
-				(at 33.02 12.7 180)
+				(at 33.02 15.24 180)
 				(length 5.08)
 				(name "2B3"
 					(effects
@@ -1115,7 +1115,7 @@
 				)
 			)
 			(pin passive line
-				(at 33.02 10.16 180)
+				(at 33.02 12.7 180)
 				(length 5.08)
 				(name "2B4"
 					(effects
@@ -1199,7 +1199,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 30.734 0)
+			(at 0 26.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1299,8 +1299,8 @@
 		)
 		(symbol "74LVC1G123_0_1"
 			(rectangle
-				(start 0 30.48)
-				(end 30.48 0)
+				(start 0 25.4)
+				(end 46.99 0)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -1311,11 +1311,11 @@
 			)
 			(polyline
 				(pts
-					(xy 0 25.4) (xy 30.48 25.4)
+					(xy 0 20.32) (xy 46.99 20.32)
 				)
 				(stroke
-					(width 0.254)
-					(type solid)
+					(width 0)
+					(type default)
 				)
 				(fill
 					(type none)
@@ -1323,19 +1323,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 12.7) (xy 15.24 12.7)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 15.24 25.4) (xy 15.24 0)
+					(xy 2.54 12.7) (xy 10.16 12.7)
 				)
 				(stroke
 					(width 0.254)
@@ -1347,7 +1335,7 @@
 			)
 			(polyline
 				(pts
-					(xy 15.24 12.7) (xy 30.48 12.7)
+					(xy 2.54 7.62) (xy 10.922 7.62)
 				)
 				(stroke
 					(width 0.254)
@@ -1357,50 +1345,323 @@
 					(type none)
 				)
 			)
-			(text "Power"
-				(at 7.62 22.86 0)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 10.922 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.541 12.7)
+				(radius 0.381)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.922 11.557) (xy 10.922 13.843) (xy 13.462 12.7) (xy 10.922 11.557)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.922 6.477) (xy 10.922 8.763) (xy 13.462 7.62) (xy 10.922 6.477)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.922 1.397) (xy 10.922 3.683) (xy 13.462 2.54) (xy 10.922 1.397)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.203 12.32) (xy 12.039 12.32) (xy 12.039 13.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.203 7.24) (xy 12.039 7.24) (xy 12.039 8)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.203 2.16) (xy 12.039 2.16) (xy 12.039 2.92)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.583 12.32) (xy 11.583 13.08) (xy 12.419 13.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.583 7.24) (xy 11.583 8) (xy 12.419 8)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.583 2.16) (xy 11.583 2.92) (xy 12.419 2.92)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.462 12.7) (xy 18.542 12.7)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.462 7.62) (xy 16.002 7.62) (xy 16.002 11.43) (xy 18.542 11.43)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.462 2.54) (xy 24.13 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 17.272 2.54) (xy 17.272 10.16) (xy 18.542 10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 17.272 2.54)
+				(radius 0.3)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 20.066 13.716) (xy 18.542 13.716) (xy 18.542 9.144) (xy 20.066 9.144)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 20.066 13.716)
+				(mid 22.352 11.43)
+				(end 20.066 9.144)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 22.352 11.43) (xy 24.892 11.43)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 24.511 2.54)
+				(radius 0.381)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 24.892 13.97)
+				(end 32.512 1.27)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 26.162 13.97) (xy 26.162 17.78) (xy 34.925 17.78)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 26.162 6.35) (xy 27.432 6.35) (xy 27.432 8.89) (xy 29.972 8.89) (xy 29.972 6.35) (xy 31.242 6.35)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 29.972 13.97) (xy 29.972 15.24) (xy 40.64 15.24)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 32.512 7.62) (xy 43.815 7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "R"
+				(at 25.4 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(text "Trigger"
-				(at 7.62 10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "Monostable"
-				(at 15.24 27.94 0)
+		)
+		(symbol "74LVC1G123_1_1"
+			(text "Monostable one-shot timer"
+				(at 22.606 22.86 0)
 				(effects
 					(font
 						(size 2.032 2.032)
 					)
 				)
 			)
-			(text "Timing"
-				(at 22.86 22.86 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "Output"
-				(at 22.86 10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(symbol "74LVC1G123_1_1"
 			(pin input line
-				(at -5.08 7.62 0)
+				(at -5.08 12.7 0)
 				(length 5.08)
 				(name "~{A}"
 					(effects
@@ -1418,7 +1679,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 5.08 0)
+				(at -5.08 7.62 0)
 				(length 5.08)
 				(name "B"
 					(effects
@@ -1472,7 +1733,7 @@
 				)
 			)
 			(pin output line
-				(at 35.56 7.62 180)
+				(at 52.07 7.62 180)
 				(length 5.08)
 				(name "Q"
 					(effects
@@ -1490,7 +1751,7 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 15.24 180)
+				(at 52.07 15.24 180)
 				(length 5.08)
 				(name "CEXT"
 					(effects
@@ -1508,7 +1769,7 @@
 				)
 			)
 			(pin passive line
-				(at 35.56 20.32 180)
+				(at 52.07 17.78 180)
 				(length 5.08)
 				(name "REXT/CEXT"
 					(effects
@@ -1526,7 +1787,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 20.32 0)
+				(at -5.08 17.78 0)
 				(length 5.08)
 				(name "VCC"
 					(effects
@@ -1887,7 +2148,7 @@
 			)
 		)
 		(property "Footprint" "Jonas:onsemi_UQFN-12_1.7x2mm_P0.4mm"
-			(at 0 0 0)
+			(at 0.254 -3.048 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2656,7 +2917,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 1.27 15.24 0)
+			(at 0.508 18.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2732,8 +2993,8 @@
 		)
 		(symbol "SN74AUP1G74DCU_0_0"
 			(rectangle
-				(start 0 13.97)
-				(end 11.43 0)
+				(start 0 17.78)
+				(end 17.78 0)
 				(stroke
 					(width 0)
 					(type solid)
@@ -2743,7 +3004,29 @@
 				)
 			)
 		)
+		(symbol "SN74AUP1G74DCU_0_1"
+			(polyline
+				(pts
+					(xy 17.78 13.97) (xy 0 13.97)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
 		(symbol "SN74AUP1G74DCU_1_1"
+			(text "Flip-Flop"
+				(at 8.128 15.748 0)
+				(effects
+					(font
+						(size 2.032 2.032)
+					)
+				)
+			)
 			(pin input line
 				(at -5.08 8.89 0)
 				(length 5.08)
@@ -2781,7 +3064,7 @@
 				)
 			)
 			(pin output inverted
-				(at 16.51 3.81 180)
+				(at 22.86 3.81 180)
 				(length 5.08)
 				(name "Q"
 					(effects
@@ -2799,7 +3082,7 @@
 				)
 			)
 			(pin power_out line
-				(at 16.51 1.27 180)
+				(at 22.86 1.27 180)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -2817,7 +3100,7 @@
 				)
 			)
 			(pin output line
-				(at 16.51 10.16 180)
+				(at 22.86 10.16 180)
 				(length 5.08)
 				(name "Q"
 					(effects
@@ -2871,7 +3154,7 @@
 				)
 			)
 			(pin power_in line
-				(at 16.51 12.7 180)
+				(at 22.86 12.7 180)
 				(length 5.08)
 				(name "VCC"
 					(effects
@@ -4796,7 +5079,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 28.194 0)
+			(at 0 25.654 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4807,14 +5090,14 @@
 			)
 		)
 		(property "Value" "SN74LVC1G74"
-			(at 0.254 -1.524 0)
+			(at -0.254 -1.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
@@ -4896,8 +5179,8 @@
 		)
 		(symbol "SN74LVC1G74_0_1"
 			(rectangle
-				(start 0 27.94)
-				(end 35.56 0)
+				(start 0 25.4)
+				(end 20.32 0)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -4906,98 +5189,18 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 22.86) (xy 35.56 22.86)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 10.16) (xy 17.78 10.16)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 17.78 22.86) (xy 17.78 0)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 17.78 10.16) (xy 35.56 10.16)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(text "Power"
-				(at 8.89 20.32 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "Clock / Data"
-				(at 8.89 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "D Flip-Flop"
-				(at 17.78 25.4 0)
+		)
+		(symbol "SN74LVC1G74_1_1"
+			(text "Flip-Flop"
+				(at 10.414 13.208 0)
 				(effects
 					(font
 						(size 2.032 2.032)
 					)
 				)
 			)
-			(text "Set / Reset"
-				(at 26.67 20.32 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "Outputs"
-				(at 26.67 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(symbol "SN74LVC1G74_1_1"
-			(pin input line
-				(at -5.08 5.08 0)
+			(pin input clock
+				(at -5.08 7.62 0)
 				(length 5.08)
 				(name "CLK"
 					(effects
@@ -5015,7 +5218,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 2.54 0)
+				(at -5.08 17.78 0)
 				(length 5.08)
 				(name "D"
 					(effects
@@ -5033,7 +5236,7 @@
 				)
 			)
 			(pin output line
-				(at 40.64 2.54 180)
+				(at 25.4 7.62 180)
 				(length 5.08)
 				(name "~{Q}"
 					(effects
@@ -5051,7 +5254,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 12.7 0)
+				(at 17.78 -5.08 90)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -5069,7 +5272,7 @@
 				)
 			)
 			(pin output line
-				(at 40.64 5.08 180)
+				(at 25.4 17.78 180)
 				(length 5.08)
 				(name "Q"
 					(effects
@@ -5086,8 +5289,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at 40.64 12.7 180)
+			(pin input inverted
+				(at 10.16 -5.08 90)
 				(length 5.08)
 				(name "~{CLR}"
 					(effects
@@ -5104,8 +5307,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at 40.64 17.78 180)
+			(pin input inverted
+				(at 10.16 30.48 270)
 				(length 5.08)
 				(name "~{PRE}"
 					(effects
@@ -5123,7 +5326,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 17.78 0)
+				(at 17.78 30.48 270)
 				(length 5.08)
 				(name "VCC"
 					(effects
