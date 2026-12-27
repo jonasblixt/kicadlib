@@ -841,6 +841,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal` (504050-0491) - copied 2026-12-20 from the KiCad stock footprint Connector_Molex:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal, pads, silk and courtyard unchanged; only the name, descr and 3D model differ
 - [ ] `Wurth_60124602122404` (WR-SMP plug, THR, lfvna input and LO) - generated 2026-12-20 by `scripting/gen_wurth_60124602122404.py` from the Wurth data sheet 60124602122404 page 1 (hole pattern). Check: the C-shaped ground land is a custom SMD pad 2 with paste, joined to the four 1.36 mm holes; the centre contact is an SMD pad 0.48 x 1.15 on F.Cu at +Y, 0.76 mm from the land on each side; the land's 4.6 mm copper-free circle and 2.0 mm slot as drawn
 - [ ] `Wurth_61612002121503` (WR-SMB jack) - copied 2026-12-20 from the KiCad stock footprint Connector_Coaxial:SMB_Jack_Vertical, pads, silk and courtyard unchanged; only the name, descr, fields and 3D model differ
+- [ ] `Wurth_60311002114501` (WR-SMA jack, right angle) - copied 2026-12-23 from the KiCad stock footprint Connector_Coaxial:SMA_Amphenol_901-143_Horizontal, pads, silk, fab and courtyard unchanged; the holes and the body match the Wurth data sheet page 1. The stock Edge.Cuts line (4.5 mm from the centre pin) is moved to Dwgs.User, so that it does not cut the board. Check: pad sizes 2.3 and 2.5 mm are the stock values, not from Wurth
 
 ### 3D models
 
@@ -894,6 +895,7 @@ of the 2026-10-19 renames (F4.8/F5.3; `docs/rename-batch-2026-10.md`).
 - [ ] `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal.step` - Molex's own STEP (TraceParts, part version 1.0.2, supplied by Jonas 2026-12-20)
 - [ ] `Wurth_60124602122404.step` - Wurth's own STEP (STEP_60124602122404 rev1, supplied by Jonas 2026-12-20)
 - [ ] `Wurth_61612002121503.step` - Wurth's own STEP (STEP_61612002121503 rev1, supplied by Jonas 2026-12-20)
+- [ ] `Wurth_60311002114501.step` - Wurth's own STEP (Download_STP_60311002114501 rev1, supplied by Jonas 2026-12-23)
 
 ### 3D model placements
 
@@ -961,6 +963,7 @@ Every footprint where Claude placed or adjusted a 3D model (model file, offset, 
 - [ ] `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal`: `Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal.step` offset (2.25, -5.345, 0) (as the 10-pin one, triangle at pad 1)
 - [ ] `Wurth_60124602122404`: `Wurth_60124602122404.step` offset (0, 0, 1.4), rotate (0, 0, -90). The STEP has the centre-contact tab along -X with its underside at z -1.4, where the data sheet puts the board (2.5 mm above the post tips); checked with render_footprints.py: the tab lies on pad 1 and the body on the board
 - [ ] `Wurth_61612002121503`: `Wurth_61612002121503.step` identity transform. The STEP's z = 0 is the body underside (7.56 mm above, 3.94 mm below, as the data sheet); the part is symmetric, so the rotation does not matter
+- [ ] `Wurth_60311002114501`: `Wurth_60311002114501.step` offset (0, 3.5, 6.16), rotate (-90, 0, 180). Measured with an STL export of a test board: the five pins are centred in the holes, 3.94 mm below and 9.66 mm above the board surface, front at 11.5 mm, as the data sheet
 
 ## F9. 3D model placement check (2026-10-20)
 
